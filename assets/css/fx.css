@@ -245,3 +245,11 @@ img.av{width:48px;height:48px;object-fit:cover;background:none;box-shadow:0 0 0 
 @media (min-width:1080px){ .nav-in .logo-img{height:56px;margin:-4px 0;} }
 .foot .logo-img{height:96px;}
 @media (max-width:359px){ .nav-in .logo-img{height:38px;} }
+
+/* ---------- teal buttons: light shimmering stroke so they never melt into photos or teal bands ---------- */
+.btn-teal::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;z-index:-1;
+  background:conic-gradient(from var(--ang),rgba(255,255,255,.35),#fff 12%,#BEE5DD 22%,rgba(255,255,255,.3) 38%,rgba(255,255,255,.3) 55%,#8FEDE4 70%,#fff 82%,rgba(255,255,255,.35));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spinb 3.6s linear infinite;}
+.btn-teal{box-shadow:0 10px 24px rgba(52,198,190,.3),0 0 0 1px rgba(255,255,255,.08);}
+.btn-teal:hover::before{padding:2px;animation-duration:1.8s;}
+@media (prefers-reduced-motion:reduce){ .btn-teal::before{animation:none;background:linear-gradient(120deg,#fff,#BEE5DD,#fff);} }
