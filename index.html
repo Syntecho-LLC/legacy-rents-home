@@ -40,7 +40,6 @@
       <div class="dd">
         <button type="button" class="dd-btn" aria-expanded="false">Communities <i class="chev"></i></button>
         <div class="dd-menu">
-          <a href="https://legacyhomesrent.com/our-properties">All communities</a>
           <a href="https://legacyhomesrent.com/north-carolina">North Carolina</a>
           <a class="sub" href="https://legacyhomesrent.com/north-carolina/hickory">Hickory</a>
           <a class="sub" href="https://legacyhomesrent.com/north-carolina/conover">Conover</a>
@@ -77,7 +76,6 @@
     <a href="https://legacyhomesrent.com/north-carolina/conover">Conover, NC</a>
     <a href="https://legacyhomesrent.com/north-carolina/newton">Newton, NC</a>
     <a href="https://legacyhomesrent.com/texas">Texas: Waco, Temple, Belton</a>
-    <a href="https://legacyhomesrent.com/our-properties">All communities</a>
     <p class="sheet-h">Residents</p>
     <a href="https://legacyhomesrent.com/resident-portal">Resident Portal</a>
     <a href="https://legacyhomesrent.com/contact">Contact us</a>
@@ -97,9 +95,9 @@
     <source media="(max-width:767px)" srcset="assets/img/hero-m.webp">
     <img src="assets/img/hero.webp" alt="Row of brand-new Legacy townhomes with covered front porches" width="1600" height="800" fetchpriority="high">
   </picture>
-  <!-- Drone flyover of a Legacy community (Fairgrove, Conover). lr.js picks the 720p or 1280p file and only plays it when motion is allowed; the photo above stays as the fallback. -->
-  <video class="hero-video" id="heroVideo" muted loop playsinline preload="none" poster="assets/video/hero-poster.webp" aria-hidden="true"
-    data-src-sm="assets/video/hero-720.mp4" data-src-lg="assets/video/hero-1280.mp4"></video>
+  <!-- Drone flyover of a Legacy community (AC Little drone edit from the client). lr.js picks the 720p or 1280p file and only plays it when motion is allowed; the photo above stays as the fallback. -->
+  <video class="hero-video" id="heroVideo" muted loop playsinline preload="none" poster="assets/video/hero-poster.webp?v=2" aria-hidden="true"
+    data-src-sm="assets/video/hero-720.mp4?v=2" data-src-lg="assets/video/hero-1280.mp4?v=2"></video>
   <div class="hero-in wrap">
     <p class="kick kick-l"><span class="dot"></span>Now leasing in NC &amp; TX</p>
     <h1 id="h1">Rent Better.<br><span class="t">Live Better.</span></h1>
@@ -179,7 +177,7 @@
         <p class="kick">Our Communities</p>
         <h2 id="comm-h" class="h2">Find your place.</h2>
       </div>
-      <a class="tlink" href="https://legacyhomesrent.com/our-properties">View all locations <span class="ar-s" aria-hidden="true">→</span></a>
+      <a class="tlink" href="https://legacyhomesrent.com/find-a-home">View all homes <span class="ar-s" aria-hidden="true">→</span></a>
     </div>
     <div class="cities">
       <a class="city" href="https://legacyhomesrent.com/north-carolina/hickory">
@@ -235,14 +233,14 @@
         <button type="button" class="rnav" data-rev="1" aria-label="Next reviews">→</button>
       </div>
     </div>
-    <!-- Avatars are the same stand-in portraits the live homepage uses for these reviews, not the reviewers' own photos. -->
+    <!-- Reviewers are shown by initials: the client asked for no stand-in or AI portraits (correction 4A, Dec 2026). -->
     <div class="rev-track" id="revs" tabindex="0" aria-label="Google reviews">
-      <figure class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“We’ve been renting for a year from Legacy and it’s been great! Jasmine specifically has been the most helpful, quick to answer any and all questions we may have in the residents department.”</blockquote><figcaption><img class="av" src="assets/img/reviews/caleb-b.webp" alt="" width="96" height="96" loading="lazy"><span><b>Caleb B.</b><small>Google review</small></span></figcaption></figure>
-      <figure class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“We requested a showing and immediately got a response for the next day. When we decided we needed something bigger she suggested another property in Newton to see the next day. The home was spacious and beautifully built.”</blockquote><figcaption><img class="av" src="assets/img/reviews/kara-m.webp" alt="" width="96" height="96" loading="lazy"><span><b>Kara M.</b><small>Google review</small></span></figcaption></figure>
-      <figure class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“I’ve been leasing a Legacy property for a year now and they have been a wonderful team to work with! They are very responsive and always willing to help however they can.”</blockquote><figcaption><img class="av" src="assets/img/reviews/elizabeth-e.webp" alt="" width="96" height="96" loading="lazy"><span><b>Elizabeth E.</b><small>Google review</small></span></figcaption></figure>
-      <figure class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“I just got medically retired from the Air Force and moved back to NC. I needed a place to live and Legacy worked with me for months. Very professional and absolutely wonderful to work with.”</blockquote><figcaption><img class="av" src="assets/img/reviews/chris-s.webp" alt="" width="96" height="96" loading="lazy"><span><b>Chris S.</b><small>Google review</small></span></figcaption></figure>
-      <figure class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“It was a breath of fresh air to interact with an actual human instead of AI text messaging from other renters. Knowledgeable and present for the whole process!”</blockquote><figcaption><img class="av" src="assets/img/reviews/charlie-l.webp" alt="" width="96" height="96" loading="lazy"><span><b>Charlie L.</b><small>Google review</small></span></figcaption></figure>
-      <figure class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“From the very beginning she was with us every single step of the way and truly made finding our dream home such a smooth and stress-free experience.”</blockquote><figcaption><img class="av" src="assets/img/reviews/alexis-c.webp" alt="" width="96" height="96" loading="lazy"><span><b>Alexis C.</b><small>Google review</small></span></figcaption></figure>
+      <figure class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“We’ve been renting for a year from Legacy and it’s been great! Jasmine specifically has been the most helpful, quick to answer any and all questions we may have in the residents department.”</blockquote><figcaption><span class="av" aria-hidden="true">CB</span><span><b>Caleb B.</b><small>Google review</small></span></figcaption></figure>
+      <figure class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“We requested a showing and immediately got a response for the next day. When we decided we needed something bigger she suggested another property in Newton to see the next day. The home was spacious and beautifully built.”</blockquote><figcaption><span class="av" aria-hidden="true">KM</span><span><b>Kara M.</b><small>Google review</small></span></figcaption></figure>
+      <figure class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“I’ve been leasing a Legacy property for a year now and they have been a wonderful team to work with! They are very responsive and always willing to help however they can.”</blockquote><figcaption><span class="av" aria-hidden="true">EE</span><span><b>Elizabeth E.</b><small>Google review</small></span></figcaption></figure>
+      <figure class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“I just got medically retired from the Air Force and moved back to NC. I needed a place to live and Legacy worked with me for months. Very professional and absolutely wonderful to work with.”</blockquote><figcaption><span class="av" aria-hidden="true">CS</span><span><b>Chris S.</b><small>Google review</small></span></figcaption></figure>
+      <figure class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“It was a breath of fresh air to interact with an actual human instead of AI text messaging from other renters. Knowledgeable and present for the whole process!”</blockquote><figcaption><span class="av" aria-hidden="true">CL</span><span><b>Charlie L.</b><small>Google review</small></span></figcaption></figure>
+      <figure class="rev"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><blockquote>“From the very beginning she was with us every single step of the way and truly made finding our dream home such a smooth and stress-free experience.”</blockquote><figcaption><span class="av" aria-hidden="true">AC</span><span><b>Alexis C.</b><small>Google review</small></span></figcaption></figure>
     </div>
   </div>
 </section>
@@ -300,7 +298,6 @@
     <div class="foot-col">
       <p class="foot-h">Quick Links</p>
       <a href="https://legacyhomesrent.com/find-a-home">Find a Home</a>
-      <a href="https://legacyhomesrent.com/our-properties">Communities</a>
       <a href="#why">Why Legacy</a>
       <a href="https://legacyhomesrent.com/resident-portal">Residents</a>
     </div>
